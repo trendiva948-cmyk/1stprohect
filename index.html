@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head><title>Paper & Pen</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+  <nav>
+    <b onclick="go('home')" style="cursor:pointer">🪶 Paper & Pen</b>
+    <div>
+      <a onclick="go('home')">Home</a>
+      <a onclick="go('shop')">Shop</a>
+      <a onclick="go('orders')">My Orders</a>
+      <a onclick="go('about')">About</a>
+      <a onclick="go('cart')">🛒 (<span id="cnt">0</span>)</a>
+    </div>
+  </nav>
+
+  <!-- 1. LOGIN / SIGN UP -->
+  <section id="login" class="page hero">
+    <div class="card-box">
+      <div class="tabs"><button class="btn" onclick="t('Welcome Back!','Login')">Login</button><button class="btn alt" onclick="t('Create Account','Sign Up')">Sign Up</button></div>
+      <h2 id="lt">Welcome Back!</h2>
+      <input id="em" placeholder="Email Address">
+      <input type="password" placeholder="Password">
+      <button id="lb" class="btn full" onclick="go('home')">Login</button>
+    </div>
+  </section>
+
+  <!-- 2. HOME -->
+  <section id="home" class="page hero" hidden>
+    <div style="max-width:480px">
+      <h1 style="font-size:3.2rem">Paper & Pen</h1>
+      <p style="margin:10px 0 20px"><b>Write • Study • Create</b><br>Your one-stop stationery shop for all your needs!</p>
+      <button class="btn" onclick="go('shop')">Shop Now</button>
+    </div>
+  </section>
+
+  <!-- 3. OUR PRODUCTS -->
+  <section id="shop" class="page pad" hidden>
+    <h1 class="title">Our Products</h1>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <!-- 4. CHECKOUT -->
+  <section id="cart" class="page pad" hidden>
+    <h1 class="title">Checkout</h1>
+    <div class="two">
+      <div class="panel"><h3>Product Details</h3><div id="clist"></div><hr><h3>Total Amount: ₹<span id="tot">0</span></h3></div>
+      <div class="panel"><h3>Delivery Address</h3><input placeholder="Full Name"><input placeholder="Address"><input placeholder="City"><input placeholder="Pincode"><button class="btn full" onclick="place()">Place Order</button></div>
+    </div>
+  </section>
+
+  <!-- 5. MY ORDERS -->
+  <section id="orders" class="page pad" hidden>
+    <h1 class="title">My Orders</h1>
+    <div id="olist" class="panel">No orders yet.</div>
+  </section>
+
+  <!-- 6. ABOUT US -->
+  <section id="about" class="page hero" hidden>
+    <div style="max-width:500px">
+      <h1>About Us</h1>
+      <p style="margin:15px 0">We believe in the power of good stationery. Paper & Pen is your trusted destination for high-quality notebooks, pens and more — because every great idea starts with a pen!</p>
+      <button class="btn" onclick="go('shop')">Shop Now</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
