@@ -1,0 +1,30 @@
+/* 1. Basic Setup */
+[hidden] { display: none !important; }
+* { box-sizing: border-box; margin: 0; font-family: sans-serif; }
+body { background: #f8f1e7; color: #3b2314; }
+h1, h2, h3 { font-family: Georgia, serif; }
+
+/* 2. Top Navigation */
+nav { display: flex; justify-content: space-between; padding: 15px 7%; background: #fdfaf5; border-bottom: 1px solid #e6d5c1; }
+nav a { margin-left: 15px; cursor: pointer; font-weight: bold; }
+
+/* 3. Hero Banner & Login Box */
+.hero { min-height: 85vh; display: flex; align-items: center; padding: 30px 8%; background: linear-gradient(90deg, #f8f1e7 55%, transparent), url('home.webp') center/cover; }
+.card-box, .panel, .pcard { background: #fdfaf5; padding: 20px; border-radius: 14px; border: 1px solid #e6d5c1; }
+.card-box { width: 320px; text-align: center; }
+
+/* 4. Inputs & Buttons */
+input { width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: 1px solid #d6c3ae; }
+.btn { padding: 10px 20px; background: #4a2c18; color: #fff; border: none; border-radius: 20px; cursor: pointer; font-weight: bold; margin-top: 8px; }
+.alt { background: #eadbc8; color: #3b2314; }
+.full { width: 100%; }
+.tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+.tabs button { flex: 1; }
+
+/* 5. Shop & Checkout Layout */
+.pad { padding: 30px 8%; }
+.title { text-align: center; margin-bottom: 20px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pcard { text-align: center; }
+.pcard img { width: 100%; height: 150px; object-fit: cover; border-radius: 10px; }
